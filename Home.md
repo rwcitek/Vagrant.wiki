@@ -1,1 +1,3 @@
-Welcome to the Vagrant wiki!
+# Welcome to the Vagrant Examples wiki!
+
+## This is a page for Vagrant Examples.
